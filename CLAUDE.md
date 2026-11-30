@@ -10,5 +10,8 @@
   AdMob eingetragen ist. Bei jeder neuen Funktion, die Daten verarbeitet (z. B. Daten-Updates
   aus diesem Repository ab v1.1, Fahrdienst-Board mit Firebase ab v1.5), beide Fassungen
   anpassen und das Datum „Stand“ ändern.
+- `nutzungsbedingungen.html` / `terms.html` sind die Nutzungsbedingungen. Google verlangt den Link pro App,
+  weil der Inhaber in der Play Console Händler ist. Bei Änderungen am Kauf (Preis, Umfang, Erstattung)
+  beide Fassungen anpassen und das Datum „Stand“ ändern. Die deutsche Fassung ist maßgeblich.
 - Die Seiten laufen über GitHub Pages (Branch `main`, Ordner `/`). `.nojekyll` nicht löschen.
 - Sprache mit dem Inhaber: Deutsch. Commit-Nachrichten: Englisch.
